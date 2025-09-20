@@ -1,0 +1,42 @@
+.quiz-card {
+  @include flex-column-left;
+  background-color: $card-background-color;
+  padding: 16px;
+  width: 100%;
+  max-width: 318px;
+  height: fit-content;
+  gap: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  &:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+  }
+
+  .quiz-card-content {
+    @include flex-column-left;
+    gap: 16px;
+    width: 100%;
+
+    h2 {
+      font-size: 24px;
+      color: $primary-text-color;
+      margin: 0;
+    }
+
+    p {
+      font-size: 14px;
+      color: $secondary-text-color;
+      margin: 0;
+    }
+  }
+
+  .quiz-card-buttons {
+    @include flex-center;
+    gap: 8px;
+  }
+
+  @include respond("sm") {
+    max-width: 100%;
+  }
+}

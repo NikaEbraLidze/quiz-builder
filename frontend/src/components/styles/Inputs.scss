@@ -1,0 +1,41 @@
+// ==========================
+// Input Styles
+// ==========================
+
+.input-text {
+  width: 100%;
+  background-color: $card-background-color;
+  color: $black-80;
+  font-size: 16px;
+  border: none;
+  border-bottom: 1px solid $black-60;
+
+  &::placeholder {
+    color: $black-80;
+  }
+
+  &:focus {
+    border-bottom: 1px solid $accent-color;
+    outline: none;
+  }
+}
+
+.input-select {
+  width: 100%;
+  background-color: $card-background-color;
+  color: $black-80;
+  font-size: 16px;
+  border: none;
+  border-bottom: 1px solid $black-60;
+  padding: 8px 4px;
+
+  &:focus {
+    border-bottom: 1px solid $accent-color;
+    outline: none;
+  }
+
+  option {
+    color: $black-80;
+    background-color: $background-color;
+  }
+}

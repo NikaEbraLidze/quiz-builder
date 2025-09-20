@@ -1,0 +1,23 @@
+.quizzes-page {
+  width: 100%;
+  max-width: 700px;
+  padding: 20px;
+  @include flex-center;
+  flex-direction: column;
+  gap: 40px;
+
+  .quizzes-heading {
+    width: 100%;
+    @include flex-center;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .quiz-page-cards {
+    width: 100%;
+    @include flex-center;
+    flex-direction: row;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}

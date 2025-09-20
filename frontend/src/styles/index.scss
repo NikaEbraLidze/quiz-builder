@@ -1,0 +1,16 @@
+@use "./reset";
+@use "@/styles/variables" as *;
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+#root {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: $background-color;
+  min-height: 100vh;
+}

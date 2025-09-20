@@ -1,0 +1,40 @@
+.question-view-container {
+  @include flex-column-left;
+  flex-direction: column;
+  background-color: $card-background-color;
+  border-radius: 10px;
+  gap: 16px;
+  padding: 20px;
+
+  .question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+
+    .question-text {
+      font-size: 16px;
+      font-weight: 500;
+    }
+  }
+
+  .answer-boolean,
+  .answer-text,
+  .option-text {
+    font-size: 15px;
+  }
+
+  .checkbox-options-container {
+    @include flex-column-left;
+    gap: 12px;
+  }
+
+  .checkbox-option {
+    @include flex-center;
+    gap: 8px;
+
+    input {
+      pointer-events: none; // read-only look
+    }
+  }
+}

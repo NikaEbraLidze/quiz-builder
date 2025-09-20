@@ -1,0 +1,35 @@
+.question-input-container {
+  @include flex-column-left;
+  flex-direction: column;
+  background-color: $card-background-color;
+  border-radius: 10px;
+  gap: 16px;
+
+  .question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+    width: 100%;
+
+    .input-label-content {
+      padding: 0;
+      width: 80%;
+    }
+  }
+
+  .boolean-buttons {
+    display: flex;
+    gap: 16px;
+  }
+
+  .checkbox-options-container {
+    @include flex-column-left;
+    gap: 16px;
+  }
+
+  .checkbox-option {
+    @include flex-center;
+    gap: 8px;
+  }
+}

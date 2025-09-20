@@ -1,0 +1,28 @@
+.quiz-details-page {
+  width: 100%;
+  max-width: 700px;
+  padding: 20px;
+  @include flex-center;
+  flex-direction: column;
+  gap: 40px;
+
+  .questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .loading-message {
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 40px;
+  }
+
+  .quiz-details-btns {
+    width: 100%;
+    @include flex-center;
+    flex-direction: row;
+    gap: 16px;
+  }
+}

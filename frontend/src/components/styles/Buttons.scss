@@ -1,0 +1,120 @@
+// ==========================
+// Button Styles
+// ==========================
+
+.btn-create-quiz {
+  @include flex-center;
+  padding: 16px;
+  width: 100%;
+  background-color: $accent-color;
+  color: $button-text;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+
+  @include respond("md") {
+    font-size: 18px;
+  }
+}
+
+.btn-details {
+  @include flex-center;
+  gap: 8px;
+  padding: 8px 24px;
+  background-color: $accent-color;
+  color: $button-text;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+
+  img {
+    width: 14px;
+  }
+}
+
+.btn-delete {
+  padding: 8px;
+  background-color: $card-red;
+  color: $button-text;
+  border: none;
+  border-radius: 5px;
+
+  img {
+    width: 14px;
+  }
+}
+
+.btn-add-question {
+  @include flex-center;
+  padding: 16px;
+  width: 100%;
+  background-color: $button-text;
+  color: $accent-color;
+  border: 1px solid $accent-color;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.btn-add-answer {
+  @include flex-center;
+  padding: 8px 12px;
+  background-color: $black-50;
+  color: $button-text;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+}
+
+.btn-bool {
+  padding: 8px 16px;
+  font-size: 14px;
+  color: $button-text;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+
+  &.btn-true {
+    background-color: $card-green;
+  }
+
+  &.btn-false {
+    background-color: $card-red;
+  }
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.back-to-quizzes {
+  @include flex-center;
+  padding: 16px;
+  width: 100%;
+  max-width: 100%;
+  background-color: $button-text;
+  color: $accent-color;
+  border: 1px solid $accent-color;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+
+  @include respond("md") {
+    font-size: 18px;
+  }
+}
+
+.delete-quiz {
+  @include flex-center;
+  padding: 16px;
+  width: 100%;
+  max-width: 100%;
+  background-color: $card-red;
+  color: $button-text;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+
+  @include respond("md") {
+    font-size: 18px;
+  }
+}
